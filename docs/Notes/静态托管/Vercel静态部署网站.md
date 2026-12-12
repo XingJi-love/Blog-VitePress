@@ -203,9 +203,9 @@
 ![Vercel静态部署网站](./Vercel静态部署网站/vercel-29.png)
 
 
-使用 [@Fgaoxing](https://www.yt-blog.top/9952/) 维护的Vercel节点，类似cf的优选节点
+使用 [@Fgaoxing](https://blog.fgx0.cn/9952/) 维护的Vercel节点，类似cf的优选节点
 
-我们解析这里修改成 `CNAME` 记录，值 `vercel.cdn.yt-blog.top`，确认添加
+我们解析这里修改成 `CNAME` 记录，值 `vercel.cdn.fgx0.cn`，确认添加
 
 ![Vercel静态部署网站](./Vercel静态部署网站/vercel-30.png)
 
@@ -224,4 +224,4 @@
 
 * [炸了么](https://zhale.me/http/)
 
-* [Fgaoxing](https://www.yt-blog.top/)
+* [Fgaoxing](https://blog.fgx0.cn/)
